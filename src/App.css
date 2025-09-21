@@ -1,0 +1,29 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+.container{
+  display: flex;
+  justify-content: center; 
+  width:100%;
+}
+.board{
+  display: flex;
+  flex-direction: column; 
+}
+.Square{
+  width:100px;
+  height:100px;
+  margin:2px; ; 
+}
+.ResetBtn{
+  background-color: #007bff;
+  width:auto;
+  padding: 10px 20px;
+  border-radius: 5px; 
+  color:#fff;
+  border:none;
+  justify-content:center
+}
